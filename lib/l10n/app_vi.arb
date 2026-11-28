@@ -1,0 +1,172 @@
+{
+  "@@locale": "vi",
+
+  "appTitle": "Đốm Lửa",
+  "tagline": "Tìm những đốm lửa dưới lớp tro.",
+
+  "modeDaily": "Đồng tro hôm nay",
+  "modeDailySub": "Mỗi ngày một đồng tro, ai cũng giống nhau",
+  "modeEndless": "Đốm nối đốm",
+  "modeEndlessSub": "Đi được bao xa thì đi",
+  "modePractice": "Tập suy",
+  "modePracticeSub": "Không giới hạn lượt chạm",
+
+  "navMap": "Bản đồ đồng tro",
+  "navMedals": "Thành tích",
+  "navHowTo": "Cách chơi",
+  "navSettings": "Cài đặt",
+
+  "levelLabel": "Màn {n}",
+  "@levelLabel": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "movesLeft": "Lượt còn lại",
+  "embersLeft": "Đốm còn lại",
+  "boardLabel": "Đồng tro {size}×{size}",
+  "@boardLabel": {
+    "placeholders": { "size": { "type": "int" } }
+  },
+  "fieldWider": "Đồng tro rộng hơn",
+
+  "wonTitle": "Đã tìm hết đốm",
+  "lostTitle": "Tro đã nguội",
+  "youVsMachine": "Bạn {you} lượt, máy {machine} lượt",
+  "@youVsMachine": {
+    "placeholders": {
+      "you": { "type": "int" },
+      "machine": { "type": "int" }
+    }
+  },
+  "beatMachineNote": "Ít hơn máy cần.",
+  "lossDeducible": "Đốm cuối đã có thể suy ra được.",
+  "lossFewLeft": "Còn {n} chỗ có thể. Thêm một lượt nữa là ra.",
+  "@lossFewLeft": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "lossNotEnough": "Chưa đủ tin. Lần sau thử chạm vào giữa đồng tro trước.",
+
+  "nextLevel": "Màn tiếp",
+  "playAgain": "Chơi lại",
+  "tryAgain": "Thử lại",
+  "backHome": "Quay lại",
+  "copyResult": "Chép kết quả",
+  "copiedResult": "Đã chép kết quả",
+
+  "dailyDoneTitle": "Xong đồng tro hôm nay",
+  "dailyComeBack": "Mai có đồng tro mới.",
+  "dailyStreak": "{n} ngày liền",
+  "@dailyStreak": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+
+  "practiceEasy": "Dễ",
+  "practiceNormal": "Thường",
+  "practiceHard": "Khó",
+  "practiceVeryHard": "Rất khó",
+  "practiceSpots": "{n} đốm",
+  "@practiceSpots": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+
+  "mapTitle": "Bản đồ đồng tro",
+  "mapEmpty": "Chơi đồng tro hôm nay thì tháng này bắt đầu sáng dần.",
+  "mapLegendBeat": "Hơn máy",
+  "mapLegendWon": "Tìm hết đốm",
+  "mapLegendLost": "Hết lượt",
+  "mapLegendEmpty": "Chưa chơi",
+  "mapDaysWon": "Thắng {won} trong {played} ngày",
+  "@mapDaysWon": {
+    "placeholders": {
+      "won": { "type": "int" },
+      "played": { "type": "int" }
+    }
+  },
+  "monthName": "{month, select, 1{Tháng một} 2{Tháng hai} 3{Tháng ba} 4{Tháng tư} 5{Tháng năm} 6{Tháng sáu} 7{Tháng bảy} 8{Tháng tám} 9{Tháng chín} 10{Tháng mười} 11{Tháng mười một} 12{Tháng mười hai} other{}}",
+  "@monthName": {
+    "placeholders": { "month": { "type": "String" } }
+  },
+  "monthTitle": "{name} {year}",
+  "@monthTitle": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "year": { "type": "int" }
+    }
+  },
+  "weekdayShortMon": "H",
+  "weekdayShortTue": "B",
+  "weekdayShortWed": "T",
+  "weekdayShortThu": "N",
+  "weekdayShortFri": "S",
+  "weekdayShortSat": "B",
+  "weekdayShortSun": "C",
+  "prevMonth": "Tháng trước",
+  "nextMonth": "Tháng sau",
+
+  "medalsTitle": "Thành tích",
+  "medalsEarned": "{n} trên {total}",
+  "@medalsEarned": {
+    "placeholders": {
+      "n": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "statBestLevel": "Màn cao nhất",
+  "statStreak": "Ngày liền",
+  "statDaysWon": "Số ngày thắng",
+  "statBeatMachine": "Số lần hơn máy",
+
+  "medalFirstEmber": "Đốm đầu",
+  "medalFirstEmberHow": "Tìm được đốm lửa đầu tiên",
+  "medalBareHanded": "Tay không",
+  "medalBareHandedHow": "Thắng mà lượt nào cũng chạm trúng đốm",
+  "medalBeatMachine": "Hơn máy",
+  "medalBeatMachineHow": "Thắng bằng số lượt ít hơn máy cần",
+  "medalBeatMachineThrice": "Hơn máy ba lần",
+  "medalBeatMachineThriceHow": "Làm được việc trên ba lần",
+  "medalWeekStreak": "Một tuần",
+  "medalWeekStreakHow": "Thắng bảy ngày liền",
+  "medalMonthFilled": "Một tháng",
+  "medalMonthFilledHow": "Thắng mọi ngày trong một tháng",
+  "medalLevelTen": "Màn mười",
+  "medalLevelTenHow": "Tới màn 10 của Đốm nối đốm",
+  "medalLevelTwenty": "Màn hai mươi",
+  "medalLevelTwentyHow": "Tới màn 20",
+  "medalLevelThirty": "Màn ba mươi",
+  "medalLevelThirtyHow": "Tới màn 30, chỗ phải chơi ngang máy",
+  "medalFiveEmbers": "Năm đốm",
+  "medalFiveEmbersHow": "Thắng một đồng tro 7×7 có năm đốm",
+
+  "howToTitle": "Cách chơi",
+  "howToStep1": "Chạm vào một ô tro.",
+  "howToStep2": "Con số là đốm gần nhất cách mấy bước. Đi ngang, dọc hay chéo đều tính một bước.",
+  "howToStep3": "Số 0 là tìm được một đốm. Tìm hết đốm trước khi hết lượt chạm.",
+  "howToTryIt": "Thử ngay ở đây. Hai đốm, không giới hạn lượt.",
+  "howToNoGuess": "Không bao giờ phải nhắm mắt chọn: chạm trúng đốm là việc tốt, và mọi lần chạm đều cho thêm tin.",
+  "howToDone": "Đã hiểu",
+
+  "settingsTitle": "Cài đặt",
+  "settingsLanguage": "Ngôn ngữ",
+  "settingsLanguageSystem": "Giống điện thoại",
+  "settingsSound": "Âm thanh",
+  "settingsHaptics": "Rung",
+  "settingsAbout": "Về game",
+  "settingsVersion": "Phiên bản {v}",
+  "@settingsVersion": {
+    "placeholders": { "v": { "type": "String" } }
+  },
+  "settingsOffline": "Chơi không cần mạng. Không quảng cáo, không bán gì, và không gửi gì đi đâu.",
+  "settingsDataNote": "Kỷ lục và huy chương chỉ nằm trong điện thoại này. Xóa app là mất.",
+
+  "shareHeader": "Đốm Lửa {date}",
+  "@shareHeader": {
+    "placeholders": { "date": { "type": "String" } }
+  },
+  "shareMoves": "{used}/{allowed} lượt",
+  "@shareMoves": {
+    "placeholders": {
+      "used": { "type": "int" },
+      "allowed": { "type": "int" }
+    }
+  },
+  "shareLost": "hết lượt"
+}

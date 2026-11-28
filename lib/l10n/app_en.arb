@@ -1,0 +1,172 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Emberfield",
+  "tagline": "Find the embers under the ash.",
+
+  "modeDaily": "Today's Field",
+  "modeDailySub": "One field a day, the same for everyone",
+  "modeEndless": "Ember to Ember",
+  "modeEndlessSub": "Keep going as far as you can",
+  "modePractice": "Practice",
+  "modePracticeSub": "No limit on touches",
+
+  "navMap": "Field map",
+  "navMedals": "Achievements",
+  "navHowTo": "How to play",
+  "navSettings": "Settings",
+
+  "levelLabel": "Level {n}",
+  "@levelLabel": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "movesLeft": "Touches left",
+  "embersLeft": "Embers left",
+  "boardLabel": "{size}×{size} field",
+  "@boardLabel": {
+    "placeholders": { "size": { "type": "int" } }
+  },
+  "fieldWider": "The field grows wider",
+
+  "wonTitle": "Every ember found",
+  "lostTitle": "The ash went cold",
+  "youVsMachine": "You {you} touches, the machine {machine}",
+  "@youVsMachine": {
+    "placeholders": {
+      "you": { "type": "int" },
+      "machine": { "type": "int" }
+    }
+  },
+  "beatMachineNote": "Fewer than the machine needed.",
+  "lossDeducible": "The last ember could already be worked out.",
+  "lossFewLeft": "{n} places were still possible. One more touch would have done it.",
+  "@lossFewLeft": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+  "lossNotEnough": "Not enough to go on yet. Next time try the middle of the field first.",
+
+  "nextLevel": "Next level",
+  "playAgain": "Play again",
+  "tryAgain": "Try again",
+  "backHome": "Back",
+  "copyResult": "Copy result",
+  "copiedResult": "Result copied",
+
+  "dailyDoneTitle": "Today's field is done",
+  "dailyComeBack": "A new field tomorrow.",
+  "dailyStreak": "{n} days in a row",
+  "@dailyStreak": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+
+  "practiceEasy": "Easy",
+  "practiceNormal": "Normal",
+  "practiceHard": "Hard",
+  "practiceVeryHard": "Very hard",
+  "practiceSpots": "{n} embers",
+  "@practiceSpots": {
+    "placeholders": { "n": { "type": "int" } }
+  },
+
+  "mapTitle": "Field map",
+  "mapEmpty": "Play today's field and this month starts filling in.",
+  "mapLegendBeat": "Beat the machine",
+  "mapLegendWon": "Found them all",
+  "mapLegendLost": "Ran out of touches",
+  "mapLegendEmpty": "Not played",
+  "mapDaysWon": "{won} of {played} days won",
+  "@mapDaysWon": {
+    "placeholders": {
+      "won": { "type": "int" },
+      "played": { "type": "int" }
+    }
+  },
+  "monthName": "{month, select, 1{January} 2{February} 3{March} 4{April} 5{May} 6{June} 7{July} 8{August} 9{September} 10{October} 11{November} 12{December} other{}}",
+  "@monthName": {
+    "placeholders": { "month": { "type": "String" } }
+  },
+  "monthTitle": "{name} {year}",
+  "@monthTitle": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "year": { "type": "int" }
+    }
+  },
+  "weekdayShortMon": "M",
+  "weekdayShortTue": "T",
+  "weekdayShortWed": "W",
+  "weekdayShortThu": "T",
+  "weekdayShortFri": "F",
+  "weekdayShortSat": "S",
+  "weekdayShortSun": "S",
+  "prevMonth": "Previous month",
+  "nextMonth": "Next month",
+
+  "medalsTitle": "Achievements",
+  "medalsEarned": "{n} of {total}",
+  "@medalsEarned": {
+    "placeholders": {
+      "n": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "statBestLevel": "Best level",
+  "statStreak": "Days in a row",
+  "statDaysWon": "Days won",
+  "statBeatMachine": "Times you beat the machine",
+
+  "medalFirstEmber": "First ember",
+  "medalFirstEmberHow": "Find your first ember",
+  "medalBareHanded": "Bare handed",
+  "medalBareHandedHow": "Win with every single touch landing on an ember",
+  "medalBeatMachine": "Better than the machine",
+  "medalBeatMachineHow": "Win using fewer touches than the machine needs",
+  "medalBeatMachineThrice": "Better three times",
+  "medalBeatMachineThriceHow": "Do that three times",
+  "medalWeekStreak": "A week",
+  "medalWeekStreakHow": "Win seven days in a row",
+  "medalMonthFilled": "A month",
+  "medalMonthFilledHow": "Win every day of one month",
+  "medalLevelTen": "Level ten",
+  "medalLevelTenHow": "Reach level 10 of Ember to Ember",
+  "medalLevelTwenty": "Level twenty",
+  "medalLevelTwentyHow": "Reach level 20",
+  "medalLevelThirty": "Level thirty",
+  "medalLevelThirtyHow": "Reach level 30, where the machine is the measure",
+  "medalFiveEmbers": "Five embers",
+  "medalFiveEmbersHow": "Win a 7×7 field with five embers",
+
+  "howToTitle": "How to play",
+  "howToStep1": "Touch a square of ash.",
+  "howToStep2": "The number is how many steps away the nearest ember is. Sideways, up, down and diagonal all count as one step.",
+  "howToStep3": "A zero means you found one. Find them all before the touches run out.",
+  "howToTryIt": "Try it here. Two embers, no limit.",
+  "howToNoGuess": "You never have to pick blind: touching an ember is a good thing, and every touch tells you more.",
+  "howToDone": "Got it",
+
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "Same as the phone",
+  "settingsSound": "Sound",
+  "settingsHaptics": "Vibration",
+  "settingsAbout": "About",
+  "settingsVersion": "Version {v}",
+  "@settingsVersion": {
+    "placeholders": { "v": { "type": "String" } }
+  },
+  "settingsOffline": "Plays offline. No ads, nothing to buy, and nothing is sent anywhere.",
+  "settingsDataNote": "Records and medals are kept on this phone only. Deleting the app deletes them.",
+
+  "shareHeader": "Emberfield {date}",
+  "@shareHeader": {
+    "placeholders": { "date": { "type": "String" } }
+  },
+  "shareMoves": "{used}/{allowed} touches",
+  "@shareMoves": {
+    "placeholders": {
+      "used": { "type": "int" },
+      "allowed": { "type": "int" }
+    }
+  },
+  "shareLost": "ran out of touches"
+}
