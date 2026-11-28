@@ -36,7 +36,7 @@ jobs:
         run: flutter test
 
       - name: Build for GitHub Pages
-        run: flutter build web --release --base-href /dom_lua/
+        run: flutter build web --release --base-href /dom-lua/
 
       - uses: actions/upload-pages-artifact@v3
         with:
