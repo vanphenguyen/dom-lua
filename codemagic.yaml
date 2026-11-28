@@ -95,7 +95,9 @@ workflows:
       - name: Get packages
         script: flutter pub get
       - name: Check and test
-        script: flutter analyze && flutter test
+        # Keep analyzer errors and warnings fatal, but don't fail the release build
+        # for informational deprecation notices from generated localization code.
+        script: flutter analyze --no-fatal-infos && flutter test
       - name: Apply code signing
         script: xcode-project use-profiles
       - name: Build the app
