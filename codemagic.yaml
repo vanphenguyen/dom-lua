@@ -90,7 +90,7 @@ workflows:
       cocoapods: default
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.phenv.emberfield
+        bundle_identifier: com.phenv.domlua
     scripts:
       - name: Get packages
         script: flutter pub get
