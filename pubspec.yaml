@@ -1,0 +1,102 @@
+name: emberfield
+description: "Đốm Lửa / Emberfield - game giải đố suy luận, chơi offline."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Flutter 3.50 marks package:flutter/material.dart as deprecated in favour
+  # of this package. Do not "simplify" this back to flutter/material.dart.
+  material_ui: ^1.11.1
+
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # Saves records, the map and medals on the phone. Nothing leaves the device.
+  shared_preferences: ^2.5.3
+
+# shared_preferences_android pulls in `jni`, and downloading jni 1.2.1 fails
+# on this machine every time ("Connection closed while receiving data"). 1.1.2
+# is already in the local pub cache and is the version Rót Đầy ships with, so
+# pin it and the build needs no network.
+#
+# Remove this only after `flutter pub get` succeeds without it.
+dependency_overrides:
+  jni: 1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-400.ttf
+          weight: 400
+        - asset: assets/fonts/Nunito-600.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-700.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-800.ttf
+          weight: 800
+
+  # Builds the translation code from lib/l10n/app_*.arb on `flutter pub get`.
+  generate: true
+
+# The app icon. Redraw the pictures with `python tool/make_icon.py`, then run
+# `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  image_path: assets/icon/icon.png
+  # No android/ folder in this project yet, and the tool fails rather than
+  # skips when asked for a platform that is not there. The adaptive-icon
+  # settings below are ready for the day it is added: create the folder with
+  # `flutter create --platforms=android .`, then set this to true.
+  android: false
+  adaptive_icon_background: "#2B2522"
+  adaptive_icon_foreground: assets/icon/icon_foreground.png
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
